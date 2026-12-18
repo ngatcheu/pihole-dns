@@ -28,6 +28,14 @@ dns_records:
     ip: 192.168.1.133
   - host: gitlab.homelab.local
     ip: 192.168.1.133
+  - host: registry.homelab.local
+    ip: 192.168.1.133
+  - host: airflow.homelab.local
+    ip: 192.168.1.133
+  - host: keycloak.homelab.local
+    ip: 192.168.1.133
+  - host: oauth.homelab.local
+    ip: 192.168.1.133
   - host: adminer.homelab.local
     ip: 192.168.1.133
   - host: n8n.homelab.local
@@ -44,8 +52,10 @@ dns_records:
     ip: 192.168.1.133
   - host: alertmanager.homelab.local
     ip: 192.168.1.133
-  # VM standalone-1 (Floci, émulateur AWS : datacenter-floci)
+  # VM standalone-1 (Floci : datacenter-floci, OpenLDAP : datacenter-openldap-playbooks)
   - host: floci.homelab.local
+    ip: 192.168.1.120
+  - host: ldap.homelab.local
     ip: 192.168.1.120
 
 # Wildcards (dnsmasq address=) : le domaine ET tous ses sous-domaines.
