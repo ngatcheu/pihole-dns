@@ -40,6 +40,8 @@ dns_records:
     ip: 192.168.1.133
   - host: jaeger.homelab.local
     ip: 192.168.1.133
+  - host: warap.homelab.local
+    ip: 192.168.1.133
   - host: oauth.homelab.local
     ip: 192.168.1.133
   - host: adminer.homelab.local
